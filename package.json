@@ -51,5 +51,10 @@
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*"
+	},
+	"overrides": {
+		"oxlint": "1.94.0",
+		"oxfmt": "0.79.0",
+		"@oxlint/plugins": "1.94.0"
 	}
 }
